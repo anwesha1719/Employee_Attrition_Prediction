@@ -1,33 +1,33 @@
 @'
 <div align="center">
 
-<img src="[https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit" alt="Typing SVG" />
 
 <p align="center">
   <strong>Production-grade MLOps pipeline for real-time retention risk scoring, automated multi-model tournament selection, and statistical feature drift monitoring.</strong>
 </p>
 
 <p align="center">
-  <a href="[https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app](https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app)">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🚀_LIVE_PORTAL-Launch_Streamlit_App-FF4B4B?style=for-the-badge" alt="Live Portal" />
+  <a href="https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app">
+    <img src="https://img.shields.io/badge/🚀_LIVE_PORTAL-Launch_Streamlit_App-FF4B4B?style=for-the-badge" alt="Live Portal" />
   </a>
-  <a href="[https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers](https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers)">
-    <img src="[https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B](https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B)" alt="GitHub Stars" />
+  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers">
+    <img src="https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B" alt="GitHub Stars" />
   </a>
-  <a href="[https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members](https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members)">
-    <img src="[https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981](https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981)" alt="GitHub Forks" />
+  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members">
+    <img src="https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981" alt="GitHub Forks" />
   </a>
 </p>
 
 <p align="center">
-  <img src="[https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square](https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square)" />
-  <img src="[https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white](https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white](https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white)" />
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
 </p>
 
 </div>
@@ -80,7 +80,7 @@ Employee turnover carries high recruitment and onboarding costs. The **Employee 
 
 ## 🔄 End-to-End MLOps System Architecture
 
-```mermaid
+~~~mermaid
 flowchart LR
     A[("Raw HR Data")] --> B["Data Ingestion & Preprocessing"]
     B --> C["Feature Engineering<br/>22 Signals"]
@@ -95,6 +95,26 @@ flowchart LR
     style E fill:#4f46e5,stroke:#818cf8,color:#ffffff
     style G fill:#0f172a,stroke:#38bdf8,color:#ffffff
     style I fill:#065f46,stroke:#34d399,color:#ffffff
+~~~
+
+---
+
+## 🖥️ Portal Capabilities
+
+| Module | What It Does | Key Artifacts |
+| :--- | :--- | :--- |
+| **🔮 Live Inference** | Interactive employee profile simulator with risk gauge & probability breakdown | `models/model.pkl`, `logs/inference_logs.csv` |
+| **📊 Model Lineage & Metrics** | Full leaderboard comparing candidate models, validation scores, size & latency | `reports/model_comparison.csv`, `reports/model_selection.json` |
+| **📡 Data Drift & Monitoring** | Compares live production inputs against training baselines to flag covariate shift | `src/monitor_drift.py`, `data/processed/X_test.csv` |
+
+---
+
+## 📂 Repository Structure
+
+<details>
+<summary><strong>Click to expand full project tree</strong></summary>
+
+~~~text
 Employee_Attrition_Prediction/
 ├── app.py                        # Streamlit MLOps serving & drift monitoring dashboard
 ├── employee_hpt.py               # Optuna multi-model hyperparameter tuning script
@@ -124,8 +144,48 @@ Employee_Attrition_Prediction/
 └── data/
     ├── raw/                      # Original HR attrition dataset
     └── processed/                # Processed train/test splits & drift baselines
+~~~
 
+</details>
 
-    style E fill:#4f46e5,stroke:#818cf8,color:#ffffff
-    style G fill:#0f172a,stroke:#38bdf8,color:#ffffff
-    style I fill:#065f46,stroke:#34d399,color:#ffffff
+---
+
+## 🚀 Quick Start
+
+### 1️⃣ Local Installation
+
+~~~bash
+git clone https://github.com/anwesha1719/Employee_Attrition_Prediction.git
+cd Employee_Attrition_Prediction
+
+python -m venv myenv
+# Windows (PowerShell):
+.\myenv\Scripts\Activate.ps1
+# macOS / Linux:
+source myenv/bin/activate
+
+pip install -r requirements.txt
+streamlit run app.py
+~~~
+
+### 2️⃣ Docker Container
+
+~~~bash
+docker build -t employee-attrition-portal .
+docker run -p 8501:8501 employee-attrition-portal
+~~~
+
+### 3️⃣ Reproducing Pipeline & Running Tests
+
+~~~bash
+dvc repro                 # Re-run full DVC pipeline stages
+python employee_hpt.py    # Run Optuna hyperparameter optimization
+pytest tests/             # Execute automated unit test suite
+~~~
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ by <strong>Anwesha Panda</strong> • Deployed on Streamlit Cloud</sub>
+</div>
+'@ | Set-Content -Path README.md -Encoding UTF8
