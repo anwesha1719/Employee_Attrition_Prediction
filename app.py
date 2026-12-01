@@ -334,7 +334,7 @@ def load_champion_model():
     return None, None
 
 
-@st.cache_data
+@st.cache_data(ttl=60)
 def load_reports():
     selection, metrics = None, None
     if SELECTION_PATH.exists():
@@ -346,7 +346,7 @@ def load_reports():
     return selection, metrics
 
 
-@st.cache_data
+@st.cache_data(ttl=60)
 def load_reference_data():
     full_df = None
     for candidate in (TRAIN_PATH, RAW_DATA_PATH):
