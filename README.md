@@ -1,32 +1,33 @@
+@'
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit" alt="Typing SVG" />
+<img src="[https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit](https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit)" alt="Typing SVG" />
 
 <p align="center">
   <strong>Production-grade MLOps pipeline for real-time retention risk scoring, automated multi-model tournament selection, and statistical feature drift monitoring.</strong>
 </p>
 
 <p align="center">
-  <a href="https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app">
-    <img src="https://img.shields.io/badge/🚀_LIVE_PORTAL-Launch_Streamlit_App-FF4B4B?style=for-the-badge" alt="Live Portal" />
+  <a href="[https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app](https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app)">
+    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🚀_LIVE_PORTAL-Launch_Streamlit_App-FF4B4B?style=for-the-badge" alt="Live Portal" />
   </a>
-  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers">
-    <img src="https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B" alt="GitHub Stars" />
+  <a href="[https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers](https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers)">
+    <img src="[https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B](https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B)" alt="GitHub Stars" />
   </a>
-  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members">
-    <img src="https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981" alt="GitHub Forks" />
+  <a href="[https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members](https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members)">
+    <img src="[https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981](https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981)" alt="GitHub Forks" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square" />
-  <img src="https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+  <img src="[https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square](https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square)" />
+  <img src="[https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white](https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white](https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white)" />
+  <img src="[https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white)" />
 </p>
 
 </div>
