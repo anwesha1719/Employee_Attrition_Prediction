@@ -1,4 +1,4 @@
-@'
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit" alt="Typing SVG" />
