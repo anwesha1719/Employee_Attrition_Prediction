@@ -39,7 +39,7 @@
 Employee turnover carries high recruitment and onboarding costs. The **Employee Attrition Intelligence Portal** transforms raw HR workforce data into an automated, reproducible MLOps system that:
 
 1. **Scores Attrition Risk in Real Time:** Delivers instant `Stayed` vs. `Left` verdicts with class probability gauges across **22 engineered workforce features**.
-2. **Automates Champion Selection:** Benchmarks tuned candidate classifiers (`RandomForestClassifier`, `SVC`, `GaussianNB`) via **Optuna** and **MLflow**, selecting the optimal production model based on accuracy, F1, latency, and artifact size.
+2. **Automates Champion Selection:** Benchmarks tuned candidate classifiers (`LogisticRegression`, `RandomForestClassifier`, `SVC`, `GaussianNB`) via **Optuna** and **MLflow**, selecting **Logistic Regression** as the production champion based on accuracy, F1, latency, and artifact size.
 3. **Guards Production Reliability:** Logs live inference requests (`logs/inference_logs.csv`) and runs statistical drift detection (`src/monitor_drift.py`) against reference baselines (`data/processed/X_test.csv`).
 
 ---
@@ -49,8 +49,8 @@ Employee turnover carries high recruitment and onboarding costs. The **Employee 
 <table>
   <tr>
     <td align="center" width="20%">
-      <h3>🌲 Model</h3>
-      <code>RandomForestClassifier</code><br/>
+      <h3>📈 Model</h3>
+      <code>LogisticRegression</code><br/>
       <sub>models/model.pkl</sub>
     </td>
     <td align="center" width="20%">
@@ -86,7 +86,7 @@ flowchart LR
     B --> C["Feature Engineering<br/>22 Signals"]
     C --> D["Optuna HPT & MLflow<br/>employee_hpt.py"]
     D --> E{"Multi-Criteria<br/>Champion Tournament"}
-    E -->|"Winner: RandomForest"| F[("models/model.pkl<br/>+ reports/")]
+    E -->|"Winner: Logistic Regression"| F[("models/model.pkl<br/>+ reports/")]
     F --> G["Streamlit Intelligence Portal<br/>app.py"]
     G --> H["Live Inference Logs<br/>logs/inference_logs.csv"]
     H --> I["Statistical Drift Guard<br/>src/monitor_drift.py"]
