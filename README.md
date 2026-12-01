@@ -81,15 +81,19 @@ Employee turnover carries high recruitment and onboarding costs. The **Employee 
 
 ```mermaid
 flowchart LR
-    A[(Raw HR Data)] --> B[Data Ingestion & Preprocessing]
-    B --> C[Feature Engineering\n22 Signals]
-    C --> D[Optuna HPT & MLflow\nemployee_hpt.py]
-    D --> E{Multi-Criteria\nChampion Tournament}
-    E -->|Winner: RandomForest| F[(models/model.pkl\n+ reports/)]
-    F --> G[Streamlit Intelligence Portal\napp.py]
-    G --> H[Live Inference Logs\nlogs/inference_logs.csv]
-    H --> I[Statistical Drift Guard\nsrc/monitor_drift.py]
-    I -.->|Retrain Trigger| B
+    A[("Raw HR Data")] --> B["Data Ingestion & Preprocessing"]
+    B --> C["Feature Engineering<br/>22 Signals"]
+    C --> D["Optuna HPT & MLflow<br/>employee_hpt.py"]
+    D --> E{"Multi-Criteria<br/>Champion Tournament"}
+    E -->|"Winner: RandomForest"| F[("models/model.pkl<br/>+ reports/")]
+    F --> G["Streamlit Intelligence Portal<br/>app.py"]
+    G --> H["Live Inference Logs<br/>logs/inference_logs.csv"]
+    H --> I["Statistical Drift Guard<br/>src/monitor_drift.py"]
+    I -.->|"Retrain Trigger"| B
+
+    style E fill:#4f46e5,stroke:#818cf8,color:#ffffff
+    style G fill:#0f172a,stroke:#38bdf8,color:#ffffff
+    style I fill:#065f46,stroke:#34d399,color:#ffffff
 Employee_Attrition_Prediction/
 ├── app.py                        # Streamlit MLOps serving & drift monitoring dashboard
 ├── employee_hpt.py               # Optuna multi-model hyperparameter tuning script
