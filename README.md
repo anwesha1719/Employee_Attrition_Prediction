@@ -1,56 +1,107 @@
-# 🎯 Employee Attrition Intelligence Portal
+<div align="center">
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app)
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Champion%20Model-F7931E?logo=scikitlearn&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-Experiment%20Tracking-0194E2?logo=mlflow&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-Pipeline%20%26%20Data%20Versioning-945DD6?logo=dvc&logoColor=white)
-![Optuna](https://img.shields.io/badge/Optuna-Hyperparameter%20Tuning-4C72B0)
-![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-Automated%20Tests-0A9EDC?logo=pytest&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=800&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=750&lines=Employee+Attrition+Intelligence+Portal;End-to-End+MLOps+%26+Drift+Monitoring+System;DVC+%E2%80%A2+MLflow+%E2%80%A2+Optuna+%E2%80%A2+Docker+%E2%80%A2+Streamlit" alt="Typing SVG" />
 
-An end-to-end **MLOps machine learning system** and interactive **Streamlit Intelligence Portal** that predicts employee attrition risk in real time, tracks multi-model Optuna tournament benchmarks, and monitors production statistical data drift.
+<p align="center">
+  <strong>Production-grade MLOps pipeline for real-time retention risk scoring, automated multi-model tournament selection, and statistical feature drift monitoring.</strong>
+</p>
 
-🔗 **Live App:** [Employee Attrition Intelligence Portal](https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app)
+<p align="center">
+  <a href="https://employeeattritionprediction-a9vyigst2aekc8u8gl2nt8.streamlit.app">
+    <img src="https://img.shields.io/badge/🚀_LIVE_PORTAL-Launch_Streamlit_App-FF4B4B?style=for-the-badge" alt="Live Portal" />
+  </a>
+  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/stargazers">
+    <img src="https://img.shields.io/github/stars/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=F59E0B" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/anwesha1719/Employee_Attrition_Prediction/network/members">
+    <img src="https://img.shields.io/github/forks/anwesha1719/Employee_Attrition_Prediction?style=for-the-badge&color=10B981" alt="GitHub Forks" />
+  </a>
+</p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-Champion_Model-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Optuna-Bayesian_HPT-4C72B0?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLflow-Experiment_Tracking-0194E2?style=flat-square&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/DVC-Reproducible_DAG-945DD6?style=flat-square&logo=dvc&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-Unit_Tested-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-Interactive_Analytics-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+</p>
 
-## ✨ Key Features
-
-- **🔮 Real-Time Attrition Risk Scoring:** Interactive inference portal with class probability gauges and retention verdicts (`Stayed` vs. `Left`) served by the production champion model.
-- **🏆 Multi-Criteria Model Lineage & Benchmark:** Automated tournament selection across tuned candidate classifiers (Random Forest, SVM, GaussianNB, etc.) evaluating validation accuracy, macro F1, inference latency, and artifact size.
-- **📡 Production Logging & Statistical Drift Guard:** Captures live inference payloads (`logs/inference_logs.csv`) and detects feature distribution shifts against reference baselines (`data/processed/X_test.csv`).
-- **🔁 Reproducible DVC + Optuna + MLflow Pipeline:** Modular 6-stage pipeline driven by `params.yaml`, hyperparameter optimization (`employee_hpt.py`), experiment logging, unit tests (`pytest`), and Docker containerization.
-
----
-
-## 📊 Champion Model Performance
-
-| Metric / Attribute | Value |
-| :--- | :--- |
-| **Champion Algorithm** | `RandomForestClassifier` (`models/model.pkl`) |
-| **Test Accuracy** | **74.75%** |
-| **Macro F1 Score** | **0.747** |
-| **Inference Latency** | **8.46 ms** |
-| **Feature Count** | **22 engineered HR & engagement features** |
+</div>
 
 ---
 
-## 🏗️ Project Architecture
+## 🌟 Executive Overview
 
-```text
+Employee turnover carries high recruitment and onboarding costs. The **Employee Attrition Intelligence Portal** transforms raw HR workforce data into an automated, reproducible MLOps system that:
+
+1. **Scores Attrition Risk in Real Time:** Delivers instant `Stayed` vs. `Left` verdicts with class probability gauges across **22 engineered workforce features**.
+2. **Automates Champion Selection:** Benchmarks tuned candidate classifiers (`RandomForestClassifier`, `SVC`, `GaussianNB`) via **Optuna** and **MLflow**, selecting the optimal production model based on accuracy, F1, latency, and artifact size.
+3. **Guards Production Reliability:** Logs live inference requests (`logs/inference_logs.csv`) and runs statistical drift detection (`src/monitor_drift.py`) against reference baselines (`data/processed/X_test.csv`).
+
+---
+
+## 🏆 Production Champion Scorecard
+
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <h3>🌲 Model</h3>
+      <code>RandomForestClassifier</code><br/>
+      <sub>models/model.pkl</sub>
+    </td>
+    <td align="center" width="20%">
+      <h3>🎯 Accuracy</h3>
+      <strong>74.75%</strong><br/>
+      <sub>Holdout Test Set</sub>
+    </td>
+    <td align="center" width="20%">
+      <h3>⚖️ Macro F1</h3>
+      <strong>0.747</strong><br/>
+      <sub>Balanced Precision/Recall</sub>
+    </td>
+    <td align="center" width="20%">
+      <h3>⚡ Latency</h3>
+      <strong>8.46 ms</strong><br/>
+      <sub>Real-Time Inference</sub>
+    </td>
+    <td align="center" width="20%">
+      <h3>🧬 Features</h3>
+      <strong>22 Signals</strong><br/>
+      <sub>Engineered HR Pipeline</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🔄 End-to-End MLOps System Architecture
+
+```mermaid
+flowchart LR
+    A[(Raw HR Data)] --> B[Data Ingestion & Preprocessing]
+    B --> C[Feature Engineering\n22 Signals]
+    C --> D[Optuna HPT & MLflow\nemployee_hpt.py]
+    D --> E{Multi-Criteria\nChampion Tournament}
+    E -->|Winner: RandomForest| F[(models/model.pkl\n+ reports/)]
+    F --> G[Streamlit Intelligence Portal\napp.py]
+    G --> H[Live Inference Logs\nlogs/inference_logs.csv]
+    H --> I[Statistical Drift Guard\nsrc/monitor_drift.py]
+    I -.->|Retrain Trigger| B
 Employee_Attrition_Prediction/
 ├── app.py                        # Streamlit MLOps serving & drift monitoring dashboard
 ├── employee_hpt.py               # Optuna multi-model hyperparameter tuning script
-├── dvc.yaml                      # Reproducible DVC pipeline stages
+├── dvc.yaml                      # Reproducible 6-stage DVC pipeline definition
 ├── dvc.lock                      # Locked pipeline stage & artifact hashes
 ├── params.yaml                   # Centralized pipeline & hyperparameter config
-├── Dockerfile                    # Container build definition for production serving
+├── Dockerfile                    # Production container definition
 ├── requirements.txt              # Python dependencies
 ├── src/
-│   ├── data_ingestion.py         # Raw dataset loading & validation
+│   ├── data_ingestion.py         # Raw dataset loading & schema validation
 │   ├── data_preprocessing.py     # Cleaning, encoding & train/test splitting
-│   ├── feature_engineering.py    # Domain feature creation & transformations
+│   ├── feature_engineering.py    # Domain feature creation & scaling pipelines
 │   ├── model_building.py         # Champion model training & serialization
 │   ├── model_evaluation.py       # Multi-criteria benchmarking & report generation
 │   └── monitor_drift.py          # Inference logging & statistical drift detection
@@ -68,3 +119,8 @@ Employee_Attrition_Prediction/
 └── data/
     ├── raw/                      # Original HR attrition dataset
     └── processed/                # Processed train/test splits & drift baselines
+
+
+    style E fill:#4f46e5,stroke:#818cf8,color:#ffffff
+    style G fill:#0f172a,stroke:#38bdf8,color:#ffffff
+    style I fill:#065f46,stroke:#34d399,color:#ffffff
